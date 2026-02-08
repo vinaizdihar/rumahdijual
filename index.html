@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Depok Property 2026 - Rumah & Tanah Dijual</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+    * { margin:0; padding:0; box-sizing:border-box; font-family:'Inter', sans-serif; }
+    body { background:#f5f5f5; color:#333; line-height:1.6; }
+    header { background:#ff6b6b; color:white; padding:30px 20px; text-align:center; }
+    header h1 { font-size:2rem; }
+    header p { font-size:1.1rem; margin-top:10px; }
+
+    .container { max-width:1200px; margin:20px auto; padding:0 20px; }
+
+    h2 { margin:20px 0; color:#333; }
+
+    /* Filter Buttons */
+    .filters { margin-bottom:20px; text-align:center; }
+    .filters button { margin:0 5px 10px 5px; padding:8px 15px; border:none; border-radius:5px; cursor:pointer; background:#ff6b6b; color:white; transition:0.3s; }
+    .filters button:hover, .filters button.active { background:#e85c5c; }
+
+    /* Listing Cards */
+    .listing { display:grid; grid-template-columns:repeat(auto-fit,minmax(280px,1fr)); gap:20px; }
+
+    .card { background:white; border-radius:10px; box-shadow:0 4px 10px rgba(0,0,0,0.1); overflow:hidden; transition:0.3s; }
+    .card:hover { transform:translateY(-5px); box-shadow:0 8px 15px rgba(0,0,0,0.15); }
+    .carousel { position:relative; overflow:hidden; }
+    .carousel img { width:100%; height:180px; object-fit:cover; display:none; }
+    .carousel img.active { display:block; }
+    .carousel button { position:absolute; top:50%; transform:translateY(-50%); background:rgba(0,0,0,0.3); border:none; color:white; padding:5px 10px; cursor:pointer; border-radius:50%; }
+    .carousel button.prev { left:10px; }
+    .carousel button.next { right:10px; }
+
+    .card-body { padding:15px; }
+    .card-body h3 { margin-bottom:10px; font-size:1.2rem; color:#ff6b6b; }
+    .card-body p { margin-bottom:8px; font-size:0.95rem; }
+    .card-body a { display:inline-block; margin-top:10px; background:#ff6b6b; color:white; padding:8px 12px; border-radius:5px; text-decoration:none; transition:0.2s; }
+    .card-body a:hover { background:#e85c5c; }
+
+    footer { text-align:center; padding:20px; margin-top:40px; background:#333; color:white; }
+</style>
+</head>
+<body>
+
+<header>
+    <h1>Depok Property 2026</h1>
+    <p>Rumah & Tanah Dijual — Update Terbaru Tahun 2026</p>
+</header>
+
+<div class="container">
+
+    <!-- Filter Buttons -->
+    <div class="filters">
+        <button class="filter-btn active" data-type="all">Semua</button>
+        <button class="filter-btn" data-type="rumah">Rumah</button>
+        <button class="filter-btn" data-type="tanah">Tanah</button>
+    </div>
+
+    <div class="listing" id="listing">
+        <!-- Rumah Card 1 -->
+        <div class="card" data-type="rumah">
+            <div class="carousel">
+                <img src="https://www.rumah123.com/images/home1.jpg" class="active" alt="Rumah Minimalis Sawangan">
+                <img src="https://www.rumah123.com/images/home1-2.jpg" alt="Rumah Minimalis Sawangan">
+                <button class="prev">&#10094;</button>
+                <button class="next">&#10095;</button>
+            </div>
+            <div class="card-body">
+                <h3>Rumah Minimalis Sawangan</h3>
+                <p>Harga: Rp 700 Juta</p>
+                <p>3 KT • 2 KM • LT 70 m² • SHM</p>
+                <a href="https://www.rumah123.com/jual/depok/rumah/" target="_blank">Cek Detail</a>
+            </div>
+        </div>
+
+        <!-- Rumah Card 2 -->
+        <div class="card" data-type="rumah">
+            <div class="carousel">
+                <img src="https://www.rumah123.com/images/home2.jpg" class="active" alt="Rumah Dekat UI">
+                <img src="https://www.rumah123.com/images/home2-2.jpg" alt="Rumah Dekat UI">
+                <button class="prev">&#10094;</button>
+                <button class="next">&#10095;</button>
+            </div>
+            <div class="card-body">
+                <h3>Rumah Dekat UI & Transportasi</h3>
+                <p>Harga: Rp 1,37 Miliar</p>
+                <p>3 KT • 2 KM • LT 77 m² • SHM</p>
+                <a href="https://www.rumah123.com/en/sale/depok/house/" target="_blank">Cek Detail</a>
+            </div>
+        </div>
+
+        <!-- Tanah Card 1 -->
+        <div class="card" data-type="tanah">
+            <div class="carousel">
+                <img src="https://www.rumah123.com/images/land1.jpg" class="active" alt="Tanah Bukit Cinere Indah">
+                <img src="https://www.rumah123.com/images/land1-2.jpg" alt="Tanah Bukit Cinere Indah">
+                <button class="prev">&#10094;</button>
+                <button class="next">&#10095;</button>
+            </div>
+            <div class="card-body">
+                <h3>Tanah Bukit Cinere Indah</h3>
+                <p>Harga: Rp 3,56 Miliar</p>
+                <p>Luas: 548 m² • SHM</p>
+                <a href="https://www.rumah123.com/jual/depok/tanah/" target="_blank">Cek Detail</a>
+            </div>
+        </div>
+
+        <!-- Tanah Card 2 -->
+        <div class="card" data-type="tanah">
+            <div class="carousel">
+                <img src="https://www.rumah123.com/images/land2.jpg" class="active" alt="Tanah Cisitu & Sawangan">
+                <img src="https://www.rumah123.com/images/land2-2.jpg" alt="Tanah Cisitu & Sawangan">
+                <button class="prev">&#10094;</button>
+                <button class="next">&#10095;</button>
+            </div>
+            <div class="card-body">
+                <h3>Tanah Luas Cisitu & Sawangan</h3>
+                <p>Harga: Rp 2,8 – 3,9 Miliar</p>
+                <p>Lokasi strategis dekat akses tol & fasilitas umum</p>
+                <a href="https://www.rumah123.com/jual/depok/tanah/" target="_blank">Cek Detail</a>
+            </div>
+        </div>
+    </div>
+</div>
+
+<footer>
+    &copy; 2026 Depok Property. Semua hak cipta dilindungi.
+</footer>
+
+<script>
+    // Filter
+    const filterButtons = document.querySelectorAll('.filter-btn');
+    const cards = document.querySelectorAll('.card');
+
+    filterButtons.forEach(btn => {
+        btn.addEventListener('click', () => {
+            filterButtons.forEach(b => b.classList.remove('active'));
+            btn.classList.add('active');
+
+            const type = btn.getAttribute('data-type');
+            cards.forEach(card => {
+                if(type === 'all' || card.getAttribute('data-type') === type){
+                    card.style.display = 'block';
+                } else {
+                    card.style.display = 'none';
+                }
+            });
+        });
+    });
+
+    // Carousel
+    document.querySelectorAll('.carousel').forEach(carousel => {
+        const imgs = carousel.querySelectorAll('img');
+        let index = 0;
+
+        const showImage = i => {
+            imgs.forEach(img => img.classList.remove('active'));
+            imgs[i].classList.add('active');
+        }
+
+        carousel.querySelector('.prev').addEventListener('click', () => {
+            index = (index - 1 + imgs.length) % imgs.length;
+            showImage(index);
+        });
+
+        carousel.querySelector('.next').addEventListener('click', () => {
+            index = (index + 1) % imgs.length;
+            showImage(index);
+        });
+    });
+</script>
+
+</body>
+</html>
